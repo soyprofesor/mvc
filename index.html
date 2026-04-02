@@ -1,0 +1,1233 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ASP.NET Core MVC PRO — 3 Oylik To'liq Dastur</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="mvc.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="logo"><span class="logo-bracket">[</span>&nbsp;ASP.NET Core MVC PRO&nbsp;<span class="logo-bracket">]</span></div>
+  <div class="header-right">
+    <div class="header-stat">Davomiyligi: <span>3 oy</span></div>
+    <div class="header-stat">Jami: <span>120 soat</span></div>
+    <div class="header-stat">Daraja: <span>PRO</span></div>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="hero-eyebrow">Faqat MVC — Hech narsa qolmaydi</div>
+  <h1>ASP.NET Core <span class="accent">MVC</span><br><span class="dim">3 Oylik To'liq Dastur</span></h1>
+  <p class="hero-desc">HTTP pipeline ichki mexanizmidan Filters, Identity, Areas, API+MVC arxitekturasi, OWASP xavfsizlik, performance va production deploy gacha — hammasi. Kuniga 2 soat × 5 kun × 12 hafta.</p>
+  <div class="hero-stats">
+    <div class="hstat"><div class="hstat-num">3</div><div class="hstat-label">Oy</div></div>
+    <div class="hstat"><div class="hstat-num">12</div><div class="hstat-label">Hafta</div></div>
+    <div class="hstat"><div class="hstat-num">60</div><div class="hstat-label">Kun</div></div>
+    <div class="hstat"><div class="hstat-num">120</div><div class="hstat-label">Soat</div></div>
+    <div class="hstat"><div class="hstat-num">55<sup>+</sup></div><div class="hstat-label">Mavzu</div></div>
+  </div>
+</div>
+
+<nav class="phase-nav">
+  <a class="pnav-item active" href="#m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+    <span class="pnav-num" style="--pc:var(--c1);--pc-bg:var(--c1b)">OY 1</span>Foundation
+  </a>
+  <a class="pnav-item" href="#m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+    <span class="pnav-num" style="--pc:var(--c2);--pc-bg:var(--c2b)">OY 2</span>Architecture & Auth
+  </a>
+  <a class="pnav-item" href="#m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+    <span class="pnav-num" style="--pc:var(--c3);--pc-bg:var(--c3b)">OY 3</span>Advanced & Deploy
+  </a>
+</nav>
+
+<div class="content">
+
+<div class="top-legend">
+  <div class="leg"><span class="leg-dot" style="background:var(--c1)"></span>1-oy: Pipeline, Controller, Routing, Views, Forms</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c2)"></span>2-oy: Filters, Identity, Auth, Caching</div>
+  <div class="leg"><span class="leg-dot" style="background:var(--c3)"></span>3-oy: Areas, API+MVC, Security, Performance, Deploy</div>
+  <div class="leg-right">▶ Haftani bosing — kunlik reja ochiladi</div>
+</div>
+
+<!-- ═══════════════════════════════════════════════
+     1-OY: FOUNDATION
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m1" style="--pc:var(--c1);--pc-bg:var(--c1b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">1-OY · HAFTA 1–4 · 40 SOAT</div>
+      <div class="phase-title">Foundation — Pipeline, Controller,<br>Views &amp; Forms</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>MVC asoslarini ichidan tushunish</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">HTTP pipeline</span>
+        <span class="chip hot">Middleware chain</span>
+        <span class="chip hot">Request lifecycle</span>
+        <span class="chip hot">Controller/Action</span>
+        <span class="chip hot">ActionResult turlari</span>
+        <span class="chip hot">Model Binding chuqur</span>
+        <span class="chip hot">Conventional routing</span>
+        <span class="chip hot">Attribute routing</span>
+        <span class="chip hot">Razor sintaksis</span>
+        <span class="chip hot">Tag Helpers</span>
+        <span class="chip hot">ViewComponent</span>
+        <span class="chip hot">EditForm + Validation</span>
+        <span class="chip hot">File upload</span>
+        <span class="chip">EF Core + MVC</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">ASP.NET Core MVC ning har bir qatlamini ichidan tushunish. HTTP so'rovidan javobgacha bo'lgan yo'lni to'liq bilish.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Har qanday MVC ilovasini noldan mustaqil qura olish.</div>
+    </div>
+  </div>
+
+  <!-- W1 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 1</span>
+      <div class="week-info">
+        <div class="week-title">HTTP Pipeline, Middleware va MVC arxitekturasi</div>
+        <div class="week-sub">Request lifecycle, Middleware chain, Program.cs, DI container</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 1</div></div>
+        <div class="day-body">
+          <div class="day-topic">ASP.NET Core arxitekturasi — Kestrel, HTTP pipeline, request lifecycle</div>
+          <div class="day-tags">
+            <span class="dtag h">Kestrel — cross-platform web server</span>
+            <span class="dtag h">HTTP pipeline — request → response</span>
+            <span class="dtag h">WebApplication.CreateBuilder()</span>
+            <span class="dtag h">app.Run() vs app.Use() vs app.Map()</span>
+            <span class="dtag">IWebHostEnvironment</span>
+            <span class="dtag">launchSettings.json</span>
+            <span class="dtag h">ASPNETCORE_ENVIRONMENT</span>
+          </div>
+          <div class="day-note">📝 Bitta so'rovning butun yo'li — Kestrel'dan HTML javobgacha debugging bilan kuzatish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 2</div></div>
+        <div class="day-body">
+          <div class="day-topic">Middleware — qanday ishlaydi, tartib, custom middleware</div>
+          <div class="day-tags">
+            <span class="dtag h">Middleware pipeline zanjiri</span>
+            <span class="dtag h">next() delegate — zanjir davomi</span>
+            <span class="dtag h">RequestDelegate</span>
+            <span class="dtag h">IMiddleware interface</span>
+            <span class="dtag h">Custom middleware yaratish</span>
+            <span class="dtag warn">Middleware TARTIB — kritik muhim</span>
+            <span class="dtag">UseExceptionHandler, UseHsts, UseHttpsRedirection</span>
+            <span class="dtag">UseStaticFiles, UseRouting, UseAuthentication, UseAuthorization</span>
+          </div>
+          <div class="day-note">⚠️ Middleware tartibini buzib — nima bo'lishini ko'rsatish</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 3</div></div>
+        <div class="day-body">
+          <div class="day-topic">Dependency Injection — built-in container, lifetime, options pattern</div>
+          <div class="day-tags">
+            <span class="dtag h">AddSingleton, AddScoped, AddTransient</span>
+            <span class="dtag h">Constructor injection</span>
+            <span class="dtag warn">Captive dependency — Singleton → Scoped</span>
+            <span class="dtag h">IOptions&lt;T&gt;, IOptionsSnapshot&lt;T&gt;, IOptionsMonitor&lt;T&gt;</span>
+            <span class="dtag">appsettings.json binding</span>
+            <span class="dtag">IConfiguration</span>
+            <span class="dtag h">Keyed services (.NET 8)</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 4</div></div>
+        <div class="day-body">
+          <div class="day-topic">MVC pattern — Model, View, Controller, request flow</div>
+          <div class="day-tags">
+            <span class="dtag h">MVC request flow — Router → Controller → View</span>
+            <span class="dtag h">AddControllersWithViews()</span>
+            <span class="dtag h">MapControllerRoute() — default route</span>
+            <span class="dtag">Convention: Controllers/ va Views/ papkalar</span>
+            <span class="dtag h">TempData, ViewData, ViewBag</span>
+            <span class="dtag warn">ViewBag vs ViewData — farqi va kamchiliklari</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 5</div></div>
+        <div class="day-body">
+          <div class="day-topic">Logging — ILogger, Serilog, structured logging, providers</div>
+          <div class="day-tags">
+            <span class="dtag h">ILogger&lt;T&gt; — DI orqali</span>
+            <span class="dtag h">LogLevel — Trace, Debug, Info, Warning, Error, Critical</span>
+            <span class="dtag h">Serilog — setup, sinks</span>
+            <span class="dtag h">Structured logging — {UserId}, {OrderId}</span>
+            <span class="dtag">Seq, ELK kirish</span>
+            <span class="dtag">RequestLoggingMiddleware</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Custom middleware chain — timing, logging, error handling, request ID</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W2 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 2</span>
+      <div class="week-info">
+        <div class="week-title">Controller, Action, ActionResult, Model Binding, Routing</div>
+        <div class="week-sub">IActionResult turlari, complex binding, route constraints, areas</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 6</div></div>
+        <div class="day-body">
+          <div class="day-topic">Controller anatomiyasi — ControllerBase vs Controller, action filters</div>
+          <div class="day-tags">
+            <span class="dtag h">Controller : Controller</span>
+            <span class="dtag h">ControllerBase — API uchun</span>
+            <span class="dtag h">[ApiController] attribute</span>
+            <span class="dtag">HttpContext, Request, Response</span>
+            <span class="dtag h">User — ClaimsPrincipal</span>
+            <span class="dtag">RouteData</span>
+            <span class="dtag h">this.View(), this.Json(), this.RedirectToAction()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 7</div></div>
+        <div class="day-body">
+          <div class="day-topic">ActionResult turlari — barcha IActionResult implementatsiyalari</div>
+          <div class="day-tags">
+            <span class="dtag h">ViewResult — View()</span>
+            <span class="dtag h">JsonResult — Json()</span>
+            <span class="dtag h">RedirectResult — Redirect(), RedirectToAction()</span>
+            <span class="dtag h">ContentResult — Content()</span>
+            <span class="dtag h">FileResult — File(), PhysicalFile()</span>
+            <span class="dtag h">StatusCodeResult — NotFound(), Ok(), BadRequest()</span>
+            <span class="dtag">EmptyResult, PartialViewResult</span>
+            <span class="dtag h">IActionResult vs ActionResult&lt;T&gt;</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 8</div></div>
+        <div class="day-body">
+          <div class="day-topic">Model Binding — chuqur: source, complex types, collections</div>
+          <div class="day-tags">
+            <span class="dtag h">Binding sources — [FromQuery], [FromRoute], [FromBody], [FromForm], [FromHeader]</span>
+            <span class="dtag h">Complex type binding</span>
+            <span class="dtag h">Collection binding — List, Dictionary</span>
+            <span class="dtag h">Custom model binder — IModelBinder</span>
+            <span class="dtag">BindAttribute — include/exclude properties</span>
+            <span class="dtag warn">Over-posting attack — [Bind] kerakligi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 9</div></div>
+        <div class="day-body">
+          <div class="day-topic">Routing — conventional, attribute, constraints, token replacement</div>
+          <div class="day-tags">
+            <span class="dtag h">MapControllerRoute() — conventional</span>
+            <span class="dtag h">[Route], [HttpGet], [HttpPost]</span>
+            <span class="dtag h">Route constraints — {id:int}, {slug:regex(...)}</span>
+            <span class="dtag h">Token replacement — [controller], [action]</span>
+            <span class="dtag h">Route order — priority</span>
+            <span class="dtag">LinkGenerator — URL yaratish</span>
+            <span class="dtag h">IUrlHelper — Url.Action(), Url.RouteUrl()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 10</div></div>
+        <div class="day-body">
+          <div class="day-topic">async Actions, IAsyncActionFilter, cancellation, HttpContext</div>
+          <div class="day-tags">
+            <span class="dtag h">async Task&lt;IActionResult&gt;</span>
+            <span class="dtag h">CancellationToken — request abort</span>
+            <span class="dtag h">HttpContext.RequestAborted</span>
+            <span class="dtag">IHttpContextAccessor — DI'dan</span>
+            <span class="dtag h">Activity — tracing</span>
+            <span class="dtag">Problem Details — RFC 7807</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Mahsulot CRUD — attribute routing, custom model binder, async actions, ProblemDetails</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W3 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 3</span>
+      <div class="week-info">
+        <div class="week-title">Razor Views, Layout, Partial, ViewComponent, Tag Helpers</div>
+        <div class="week-sub">Razor sintaksis chuqur, custom Tag Helper, ViewComponent vs Partial</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 11</div></div>
+        <div class="day-body">
+          <div class="day-topic">Razor sintaksisi chuqur — directives, expressions, code blocks</div>
+          <div class="day-tags">
+            <span class="dtag h">@model — strongly typed view</span>
+            <span class="dtag h">@Model — model data</span>
+            <span class="dtag h">@using, @inject, @functions</span>
+            <span class="dtag h">@{ } — code block</span>
+            <span class="dtag h">@if, @foreach, @for, @switch</span>
+            <span class="dtag">@Html.Raw() — unencoded</span>
+            <span class="dtag h">HTML encoding — XSS oldini olish</span>
+            <span class="dtag">@section, @RenderSection()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 12</div></div>
+        <div class="day-body">
+          <div class="day-topic">Layout, _ViewStart, _ViewImports, sections</div>
+          <div class="day-tags">
+            <span class="dtag h">_Layout.cshtml — master page</span>
+            <span class="dtag h">@RenderBody()</span>
+            <span class="dtag h">@RenderSection("Scripts", required: false)</span>
+            <span class="dtag h">_ViewStart.cshtml — default layout</span>
+            <span class="dtag h">_ViewImports.cshtml — global using</span>
+            <span class="dtag">Nested layouts</span>
+            <span class="dtag">Layout = null — layout o'chirish</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 13</div></div>
+        <div class="day-body">
+          <div class="day-topic">Tag Helpers — barcha built-in va custom yaratish</div>
+          <div class="day-tags">
+            <span class="dtag h">asp-for, asp-validation-for</span>
+            <span class="dtag h">asp-action, asp-controller, asp-route-*</span>
+            <span class="dtag h">asp-src-include, asp-append-version</span>
+            <span class="dtag h">Custom Tag Helper — TagHelper extend</span>
+            <span class="dtag h">TagHelperContext, TagHelperOutput</span>
+            <span class="dtag">[HtmlTargetElement] — target tag</span>
+            <span class="dtag">ITagHelperComponent</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 14</div></div>
+        <div class="day-body">
+          <div class="day-topic">Partial Views, ViewComponent — qachon nima ishlatish</div>
+          <div class="day-tags">
+            <span class="dtag h">Partial View — &lt;partial name="..." /&gt;</span>
+            <span class="dtag h">@await Html.PartialAsync()</span>
+            <span class="dtag h">ViewComponent — InvokeAsync()</span>
+            <span class="dtag h">&lt;vc:component-name /&gt; — Tag Helper sintaksis</span>
+            <span class="dtag warn">Partial vs ViewComponent — qachon nima?</span>
+            <span class="dtag">ViewComponent — o'z DI, o'z logic</span>
+            <span class="dtag">Default.cshtml — ViewComponent view</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 15</div></div>
+        <div class="day-body">
+          <div class="day-topic">HtmlHelper vs Tag Helpers, Display/Editor Templates</div>
+          <div class="day-tags">
+            <span class="dtag h">@Html.DisplayFor() vs asp-for</span>
+            <span class="dtag h">Display Templates — DisplayTemplates/</span>
+            <span class="dtag h">Editor Templates — EditorTemplates/</span>
+            <span class="dtag">[UIHint] attribute</span>
+            <span class="dtag h">@Html.EditorFor()</span>
+            <span class="dtag">Custom display template — DateTime</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Blog tizimi UI — Layout, ViewComponent (sidebar, recent posts), custom Tag Helper, Display/Editor templates</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W4 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 4</span>
+      <div class="week-info">
+        <div class="week-title">Forms, Validation, File Upload, EF Core + MVC</div>
+        <div class="week-sub">Server/client validation, ModelState, FluentValidation, repository pattern</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 16</div></div>
+        <div class="day-body">
+          <div class="day-topic">Forms — GET/POST, ModelState, PRG pattern</div>
+          <div class="day-tags">
+            <span class="dtag h">asp-action form Tag Helper</span>
+            <span class="dtag h">ModelState.IsValid</span>
+            <span class="dtag h">ModelState.AddModelError()</span>
+            <span class="dtag h">PRG — Post/Redirect/Get pattern</span>
+            <span class="dtag h">TempData — redirect orqali ma'lumot</span>
+            <span class="dtag">asp-validation-summary</span>
+            <span class="dtag">ValidationSummary.ModelOnly</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 17</div></div>
+        <div class="day-body">
+          <div class="day-topic">Validation — DataAnnotations, Remote, Custom, FluentValidation</div>
+          <div class="day-tags">
+            <span class="dtag h">DataAnnotations — Required, StringLength, Range, RegularExpression</span>
+            <span class="dtag h">IValidatableObject — cross-field</span>
+            <span class="dtag h">Remote validation — Ajax</span>
+            <span class="dtag h">Custom ValidationAttribute</span>
+            <span class="dtag h">FluentValidation + MVC</span>
+            <span class="dtag h">Client-side validation — jquery.validate</span>
+            <span class="dtag">ValidationBehavior — MediatR bilan</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 18</div></div>
+        <div class="day-body">
+          <div class="day-topic">File Upload — IFormFile, multiple, validation, storage</div>
+          <div class="day-tags">
+            <span class="dtag h">IFormFile — single file</span>
+            <span class="dtag h">IFormFileCollection — multiple</span>
+            <span class="dtag h">enctype="multipart/form-data"</span>
+            <span class="dtag h">File validation — size, extension, MIME</span>
+            <span class="dtag h">Stream — server'ga saqlash</span>
+            <span class="dtag">Azure Blob Storage kirish</span>
+            <span class="dtag h">Chunk upload — katta fayllar</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 19</div></div>
+        <div class="day-body">
+          <div class="day-topic">EF Core + MVC — DbContext, migrations, repository pattern</div>
+          <div class="day-tags">
+            <span class="dtag h">DbContext — AddDbContext() DI</span>
+            <span class="dtag h">Code First migrations</span>
+            <span class="dtag h">Generic Repository&lt;T&gt;</span>
+            <span class="dtag h">Unit of Work</span>
+            <span class="dtag">Async CRUD — ToListAsync(), FindAsync()</span>
+            <span class="dtag h">Pagination — PagedList</span>
+            <span class="dtag">Sorting, Filtering — IQueryable</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 20</div></div>
+        <div class="day-body">
+          <div class="day-topic">1-oy yakuniy loyiha taqdimoti</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 1-oy yakuniy loyiha: E-Commerce katalog — custom middleware, attribute routing, ViewComponents, Tag Helpers, EF Core + Repository, file upload, FluentValidation, pagination</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     2-OY: FILTERS, IDENTITY, AUTH, CACHING
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m2" style="--pc:var(--c2);--pc-bg:var(--c2b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">2-OY · HAFTA 5–8 · 40 SOAT</div>
+      <div class="phase-title">Filters, Identity, Authentication,<br>Authorization &amp; Caching</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Enterprise MVC arxitekturasi</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">IActionFilter</span>
+        <span class="chip hot">IResultFilter</span>
+        <span class="chip hot">IExceptionFilter</span>
+        <span class="chip hot">IAuthorizationFilter</span>
+        <span class="chip hot">IResourceFilter</span>
+        <span class="chip hot">IFilterFactory</span>
+        <span class="chip hot">ASP.NET Core Identity</span>
+        <span class="chip hot">UserManager, RoleManager</span>
+        <span class="chip hot">Cookie auth</span>
+        <span class="chip hot">JWT + refresh</span>
+        <span class="chip hot">External OAuth</span>
+        <span class="chip hot">Policy-based auth</span>
+        <span class="chip hot">IMemoryCache</span>
+        <span class="chip hot">IDistributedCache + Redis</span>
+        <span class="chip hot">Response Caching</span>
+        <span class="chip">Output Caching</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Cross-cutting concerns — Filters bilan. To'liq auth tizimi. Caching strategiyalari bilan performance oshirish.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Xavfsiz, keshlanadigan, production-ready MVC ilovasi.</div>
+    </div>
+  </div>
+
+  <!-- W5 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 5</span>
+      <div class="week-info">
+        <div class="week-title">Filters — barcha 5 tur, pipeline, IFilterFactory</div>
+        <div class="week-sub">Action, Result, Exception, Authorization, Resource filters — chuqur</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 21</div></div>
+        <div class="day-body">
+          <div class="day-topic">Filter pipeline — tartib, scope, shorting circuit</div>
+          <div class="day-tags">
+            <span class="dtag h">Filter pipeline tartib: Authorization → Resource → Action → Exception → Result</span>
+            <span class="dtag h">Filter scope: Global → Controller → Action</span>
+            <span class="dtag h">Short-circuit — context.Result set</span>
+            <span class="dtag">IOrderedFilter — Order property</span>
+            <span class="dtag h">ServiceFilterAttribute — DI bilan</span>
+            <span class="dtag h">TypeFilterAttribute — args bilan</span>
+          </div>
+          <div class="day-note">📝 Filter pipeline'ni console log bilan kuzatish — qaysi qaysi tartibda</div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 22</div></div>
+        <div class="day-body">
+          <div class="day-topic">IActionFilter — OnActionExecuting, OnActionExecuted</div>
+          <div class="day-tags">
+            <span class="dtag h">IActionFilter — sync</span>
+            <span class="dtag h">IAsyncActionFilter — async</span>
+            <span class="dtag h">ActionExecutingContext — argument o'zgartirish</span>
+            <span class="dtag h">ActionExecutedContext — result o'zgartirish</span>
+            <span class="dtag">Real: LoggingFilter, TimingFilter</span>
+            <span class="dtag">Real: ModelValidationFilter</span>
+            <span class="dtag">Real: AuditFilter — kim nima qildi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 23</div></div>
+        <div class="day-body">
+          <div class="day-topic">IExceptionFilter, IResultFilter, IResourceFilter</div>
+          <div class="day-tags">
+            <span class="dtag h">IExceptionFilter — global error handling</span>
+            <span class="dtag h">ExceptionContext.ExceptionHandled = true</span>
+            <span class="dtag h">IResultFilter — OnResultExecuting/Executed</span>
+            <span class="dtag h">IResourceFilter — caching, short-circuit early</span>
+            <span class="dtag">Real: GlobalExceptionFilter</span>
+            <span class="dtag">Real: CacheResourceFilter</span>
+            <span class="dtag warn">IExceptionFilter vs UseExceptionHandler — farqi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 24</div></div>
+        <div class="day-body">
+          <div class="day-topic">IAuthorizationFilter, IFilterFactory, global filters</div>
+          <div class="day-tags">
+            <span class="dtag h">IAuthorizationFilter — custom auth check</span>
+            <span class="dtag h">AuthorizationFilterContext</span>
+            <span class="dtag h">IFilterFactory — runtime filter yaratish</span>
+            <span class="dtag h">Global filters — AddControllersWithViews(o => o.Filters.Add(...))</span>
+            <span class="dtag">MiddlewareFilterAttribute</span>
+            <span class="dtag">Filter vs Middleware — qachon nima?</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 25</div></div>
+        <div class="day-body">
+          <div class="day-topic">Real-world filter kutubxonasi yaratish</div>
+          <div class="day-tags">
+            <span class="dtag h">RequestTimingFilter — har so'rovni o'lchash</span>
+            <span class="dtag h">ValidateModelFilter — [ApiController] o'rniga</span>
+            <span class="dtag h">AuditLogFilter — CRUD loglar</span>
+            <span class="dtag">RateLimitFilter — IP asosida</span>
+            <span class="dtag h">TransactionFilter — DB transaction wrap</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Filter kutubxonasi — 5 ta real filter, global + attribute asosida, testlash</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W6 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 6</span>
+      <div class="week-info">
+        <div class="week-title">ASP.NET Core Identity — to'liq</div>
+        <div class="week-sub">UserManager, RoleManager, custom user, email confirm, 2FA</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 26</div></div>
+        <div class="day-body">
+          <div class="day-topic">Identity setup, IdentityUser extend, DbContext</div>
+          <div class="day-tags">
+            <span class="dtag h">AddIdentity&lt;TUser, TRole&gt;()</span>
+            <span class="dtag h">IdentityUser extend — ApplicationUser</span>
+            <span class="dtag h">IdentityDbContext&lt;T&gt;</span>
+            <span class="dtag h">Identity tables — ASPNetUsers, Roles, Claims...</span>
+            <span class="dtag">PasswordHasher — PBKDF2</span>
+            <span class="dtag h">IdentityOptions — password policy</span>
+            <span class="dtag">SecurityStamp</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 27</div></div>
+        <div class="day-body">
+          <div class="day-topic">UserManager, SignInManager — barcha metodlar</div>
+          <div class="day-tags">
+            <span class="dtag h">UserManager.CreateAsync(), FindByEmailAsync()</span>
+            <span class="dtag h">UserManager.AddToRoleAsync(), GetRolesAsync()</span>
+            <span class="dtag h">UserManager.AddClaimAsync()</span>
+            <span class="dtag h">SignInManager.PasswordSignInAsync()</span>
+            <span class="dtag h">SignInManager.SignOutAsync()</span>
+            <span class="dtag">SignInManager.IsSignedIn()</span>
+            <span class="dtag h">PasswordSignInResult — Succeeded, LockedOut, RequiresTwoFactor</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 28</div></div>
+        <div class="day-body">
+          <div class="day-topic">Email confirmation, Password reset, Account lockout</div>
+          <div class="day-tags">
+            <span class="dtag h">GenerateEmailConfirmationTokenAsync()</span>
+            <span class="dtag h">ConfirmEmailAsync()</span>
+            <span class="dtag h">GeneratePasswordResetTokenAsync()</span>
+            <span class="dtag h">ResetPasswordAsync()</span>
+            <span class="dtag h">Account lockout — MaxFailedAccessAttempts</span>
+            <span class="dtag">LockoutEnd, AccessFailedCount</span>
+            <span class="dtag h">MailKit — email yuborish</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 29</div></div>
+        <div class="day-body">
+          <div class="day-topic">Two-Factor Authentication (2FA), Authenticator app</div>
+          <div class="day-tags">
+            <span class="dtag h">2FA setup — TOTP</span>
+            <span class="dtag h">GenerateTwoFactorTokenAsync()</span>
+            <span class="dtag h">QR code — Google Authenticator</span>
+            <span class="dtag">Recovery codes</span>
+            <span class="dtag h">SignInManager.TwoFactorAuthenticatorSignInAsync()</span>
+            <span class="dtag">SMS 2FA — Twilio</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 30</div></div>
+        <div class="day-body">
+          <div class="day-topic">RoleManager, Claims, custom UserValidator, PasswordValidator</div>
+          <div class="day-tags">
+            <span class="dtag h">RoleManager.CreateAsync()</span>
+            <span class="dtag h">Role-based claims</span>
+            <span class="dtag h">IUserClaimsPrincipalFactory — custom claims</span>
+            <span class="dtag h">IUserValidator — custom username rule</span>
+            <span class="dtag h">IPasswordValidator — custom password rule</span>
+            <span class="dtag">ClaimsTransformation — IClaimsTransformation</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: To'liq auth tizimi — register, email confirm, login, 2FA, password reset, roles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W7 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 7</span>
+      <div class="week-info">
+        <div class="week-title">Cookie, JWT, External OAuth, Policy-based Authorization</div>
+        <div class="week-sub">Sliding expiration, refresh token, Google/GitHub login, resource-based auth</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 31</div></div>
+        <div class="day-body">
+          <div class="day-topic">Cookie Authentication — sliding expiration, security</div>
+          <div class="day-tags">
+            <span class="dtag h">AddCookie() — options</span>
+            <span class="dtag h">Cookie.HttpOnly = true</span>
+            <span class="dtag h">Cookie.SecurePolicy = Always</span>
+            <span class="dtag h">SlidingExpiration = true</span>
+            <span class="dtag h">ExpireTimeSpan</span>
+            <span class="dtag warn">Cookie SameSite — CSRF relation</span>
+            <span class="dtag">Data Protection — cookie encrypt</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 32</div></div>
+        <div class="day-body">
+          <div class="day-topic">JWT Authentication + Refresh Token — MVC'da</div>
+          <div class="day-tags">
+            <span class="dtag h">JwtBearer middleware</span>
+            <span class="dtag h">Access Token + Refresh Token</span>
+            <span class="dtag h">Token storage — HttpOnly cookie (xavfsiz)</span>
+            <span class="dtag warn">localStorage — XSS xavfi</span>
+            <span class="dtag h">Silent refresh — axios interceptor</span>
+            <span class="dtag">Token revocation — blacklist</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 33</div></div>
+        <div class="day-body">
+          <div class="day-topic">External OAuth — Google, GitHub, Microsoft login</div>
+          <div class="day-tags">
+            <span class="dtag h">AddGoogle() — ClientId, ClientSecret</span>
+            <span class="dtag h">AddGitHub() — AspNet.Security.OAuth</span>
+            <span class="dtag h">ExternalLoginInfo</span>
+            <span class="dtag h">SignInManager.ExternalLoginSignInAsync()</span>
+            <span class="dtag">UserLoginTable — ASPNetUserLogins</span>
+            <span class="dtag h">Claims mapping — email, picture</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 34</div></div>
+        <div class="day-body">
+          <div class="day-topic">Policy-based Authorization — requirement, handler</div>
+          <div class="day-tags">
+            <span class="dtag h">AddAuthorization(o => o.AddPolicy(...))</span>
+            <span class="dtag h">IAuthorizationRequirement</span>
+            <span class="dtag h">AuthorizationHandler&lt;TRequirement&gt;</span>
+            <span class="dtag h">[Authorize(Policy = "MinAge18")]</span>
+            <span class="dtag">Multiple requirements — AND logic</span>
+            <span class="dtag">IAuthorizationService.AuthorizeAsync()</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 35</div></div>
+        <div class="day-body">
+          <div class="day-topic">Resource-based auth, [AllowAnonymous], Auth schemes</div>
+          <div class="day-tags">
+            <span class="dtag h">Resource-based — foydalanuvchi o'z resursini</span>
+            <span class="dtag h">AuthorizationHandler&lt;TRequirement, TResource&gt;</span>
+            <span class="dtag h">IAuthorizationService.AuthorizeAsync(user, resource, policy)</span>
+            <span class="dtag h">[AllowAnonymous] — override [Authorize]</span>
+            <span class="dtag">Multiple auth schemes — Cookie + JWT</span>
+            <span class="dtag">AddPolicyScheme — dynamic scheme selection</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Multi-scheme auth — Cookie (web), JWT (API), Google login, resource-based auth, policy</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W8 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 8</span>
+      <div class="week-info">
+        <div class="week-title">Caching — IMemoryCache, Redis, Response Cache, Output Cache</div>
+        <div class="week-sub">Cache strategies, cache invalidation, distributed cache patterns</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 36</div></div>
+        <div class="day-body">
+          <div class="day-topic">IMemoryCache — in-process, options, eviction</div>
+          <div class="day-tags">
+            <span class="dtag h">IMemoryCache — AddMemoryCache()</span>
+            <span class="dtag h">GetOrCreate(), GetOrCreateAsync()</span>
+            <span class="dtag h">AbsoluteExpiration, SlidingExpiration</span>
+            <span class="dtag h">CacheItemPriority</span>
+            <span class="dtag h">PostEvictionCallback</span>
+            <span class="dtag warn">IMemoryCache — faqat bitta server uchun</span>
+            <span class="dtag">MemoryCache size limit</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 37</div></div>
+        <div class="day-body">
+          <div class="day-topic">IDistributedCache + Redis — distributed caching</div>
+          <div class="day-tags">
+            <span class="dtag h">IDistributedCache interface</span>
+            <span class="dtag h">AddStackExchangeRedisCache()</span>
+            <span class="dtag h">GetAsync, SetAsync, RemoveAsync</span>
+            <span class="dtag h">DistributedCacheEntryOptions</span>
+            <span class="dtag h">Cache-aside pattern</span>
+            <span class="dtag">Serialization — JSON, MessagePack</span>
+            <span class="dtag">Redis Pub/Sub — cache invalidation</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 38</div></div>
+        <div class="day-body">
+          <div class="day-topic">Response Caching Middleware — HTTP cache headers</div>
+          <div class="day-tags">
+            <span class="dtag h">UseResponseCaching()</span>
+            <span class="dtag h">[ResponseCache] attribute</span>
+            <span class="dtag h">Cache-Control: max-age, no-cache, public/private</span>
+            <span class="dtag h">VaryByQueryKeys</span>
+            <span class="dtag h">VaryByHeader</span>
+            <span class="dtag warn">Response cache — auth sahifalar uchun emas</span>
+            <span class="dtag">ETags, Last-Modified</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 39</div></div>
+        <div class="day-body">
+          <div class="day-topic">Output Caching (.NET 7+) — server-side response cache</div>
+          <div class="day-tags">
+            <span class="dtag h">AddOutputCache()</span>
+            <span class="dtag h">UseOutputCache()</span>
+            <span class="dtag h">[OutputCache] attribute</span>
+            <span class="dtag h">OutputCachePolicy — custom</span>
+            <span class="dtag h">Cache tagging — eviction by tag</span>
+            <span class="dtag h">IOutputCacheStore — custom store</span>
+            <span class="dtag warn">Output Cache vs Response Cache — farqi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 40</div></div>
+        <div class="day-body">
+          <div class="day-topic">2-oy yakuniy loyiha taqdimoti</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 2-oy yakuniy loyiha: Multi-tenant blog platformasi — Filters (logging, audit, transaction), Identity + 2FA + Google, Policy-based auth, Redis cache, Output cache, resource-based authorization</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════
+     3-OY: ADVANCED, SECURITY, PERFORMANCE, DEPLOY
+═══════════════════════════════════════════════ -->
+<section class="phase-block" id="m3" style="--pc:var(--c3);--pc-bg:var(--c3b)">
+  <div class="phase-header">
+    <div>
+      <div class="phase-label">3-OY · HAFTA 9–12 · 40 SOAT</div>
+      <div class="phase-title">Areas, API+MVC, Security,<br>Performance &amp; Deploy</div>
+      <div class="phase-meta">
+        <span>📅 <strong>4 hafta · 20 kun</strong></span>
+        <span>⏱ <strong>40 soat</strong></span>
+        <span>🎯 <strong>Enterprise, secure, production-ready MVC</strong></span>
+      </div>
+      <div class="phase-chips">
+        <span class="chip hot">Areas</span>
+        <span class="chip hot">Razor Class Library</span>
+        <span class="chip hot">API Controllers</span>
+        <span class="chip hot">Minimal API</span>
+        <span class="chip hot">Swagger/OpenAPI</span>
+        <span class="chip hot">API versioning</span>
+        <span class="chip hot">CSRF/XSRF</span>
+        <span class="chip hot">XSS prevention</span>
+        <span class="chip hot">CORS</span>
+        <span class="chip hot">Rate Limiting</span>
+        <span class="chip hot">HTTPS + HSTS</span>
+        <span class="chip hot">Response compression</span>
+        <span class="chip hot">Bundling & Minification</span>
+        <span class="chip hot">Health Checks</span>
+        <span class="chip hot">Docker + Nginx</span>
+        <span class="chip">GitHub Actions</span>
+      </div>
+    </div>
+    <div class="phase-goal-box">
+      <div class="goal-label">Oy maqsadi</div>
+      <div class="goal-text">Enterprise arxitektura, OWASP xavfsizlik, performance optimizatsiya va professional deployment — hammasi bir yechimda.</div>
+      <div class="goal-outcome"><strong>Natija:</strong> Production'da ishlaydigan, xavfsiz, tez MVC ilovasi.</div>
+    </div>
+  </div>
+
+  <!-- W9 -->
+  <div class="week-block open">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 9</span>
+      <div class="week-info">
+        <div class="week-title">Areas, Razor Class Library, Modular Architecture</div>
+        <div class="week-sub">Multi-area app, shared components, plugin architecture</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 41</div></div>
+        <div class="day-body">
+          <div class="day-topic">Areas — modular MVC tuzilmasi</div>
+          <div class="day-tags">
+            <span class="dtag h">Areas/ papka strukturasi</span>
+            <span class="dtag h">[Area("Admin")] attribute</span>
+            <span class="dtag h">MapAreaControllerRoute()</span>
+            <span class="dtag h">asp-area — Tag Helper</span>
+            <span class="dtag">Area Layout — alohida _Layout</span>
+            <span class="dtag h">Area-specific _ViewStart, _ViewImports</span>
+            <span class="dtag warn">Area route naming conflict</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 42</div></div>
+        <div class="day-body">
+          <div class="day-topic">Razor Class Library — shared UI components</div>
+          <div class="day-tags">
+            <span class="dtag h">Razor Class Library project</span>
+            <span class="dtag h">Shared Views, Tag Helpers, ViewComponents</span>
+            <span class="dtag h">Static assets — wwwroot</span>
+            <span class="dtag">NuGet package sifatida</span>
+            <span class="dtag h">Override library views — convention</span>
+            <span class="dtag">Identity Razor Pages — scaffold</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 43</div></div>
+        <div class="day-body">
+          <div class="day-topic">Background Services — IHostedService, Worker Service</div>
+          <div class="day-tags">
+            <span class="dtag h">IHostedService</span>
+            <span class="dtag h">BackgroundService — ExecuteAsync()</span>
+            <span class="dtag h">IServiceScopeFactory — scoped DI in hosted</span>
+            <span class="dtag">Hangfire — dashboard, retry</span>
+            <span class="dtag h">Quartz.NET — cron jobs</span>
+            <span class="dtag">Email queue processor</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 44</div></div>
+        <div class="day-body">
+          <div class="day-topic">SignalR in MVC — real-time notifications, hub auth</div>
+          <div class="day-tags">
+            <span class="dtag h">Hub — MVC loyihasida</span>
+            <span class="dtag h">MapHub&lt;T&gt;()</span>
+            <span class="dtag h">IHubContext&lt;T&gt; — controller'dan push</span>
+            <span class="dtag h">Hub auth — [Authorize]</span>
+            <span class="dtag">Groups — user-specific notifications</span>
+            <span class="dtag h">JavaScript client — @microsoft/signalr</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 45</div></div>
+        <div class="day-body">
+          <div class="day-topic">Localization — IStringLocalizer, .resx, runtime language</div>
+          <div class="day-tags">
+            <span class="dtag h">AddLocalization()</span>
+            <span class="dtag h">IStringLocalizer&lt;T&gt;</span>
+            <span class="dtag h">.resx fayllari — Strings.uz.resx</span>
+            <span class="dtag h">RequestLocalizationOptions</span>
+            <span class="dtag h">QueryStringRequestCultureProvider</span>
+            <span class="dtag">CookieRequestCultureProvider</span>
+            <span class="dtag">IHtmlLocalizer — HTML content</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Admin area + User area — Areas, Razor Class Library, SignalR notifications, Localization</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W10 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 10</span>
+      <div class="week-info">
+        <div class="week-title">API + MVC birga, Minimal API, Swagger, Versioning</div>
+        <div class="week-sub">Hybrid app — web UI + REST API, OpenAPI spec, API versioning</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 46</div></div>
+        <div class="day-body">
+          <div class="day-topic">API Controller — [ApiController], ProblemDetails, content negotiation</div>
+          <div class="day-tags">
+            <span class="dtag h">[ApiController] — automatic model validation</span>
+            <span class="dtag h">ActionResult&lt;T&gt; — typed return</span>
+            <span class="dtag h">ProducesResponseType — Swagger</span>
+            <span class="dtag h">Content negotiation — JSON, XML</span>
+            <span class="dtag h">Problem Details — RFC 7807</span>
+            <span class="dtag">IActionResult vs ActionResult&lt;T&gt;</span>
+            <span class="dtag h">ApiBehaviorOptions — model state behavior</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 47</div></div>
+        <div class="day-body">
+          <div class="day-topic">Minimal API — endpoint groups, filters, OpenAPI</div>
+          <div class="day-tags">
+            <span class="dtag h">MapGet, MapPost, MapPut, MapDelete</span>
+            <span class="dtag h">RouteGroupBuilder — prefix, filters</span>
+            <span class="dtag h">IEndpointFilter — Minimal API filter</span>
+            <span class="dtag h">TypedResults — Results.Ok&lt;T&gt;()</span>
+            <span class="dtag">EndpointMetadata</span>
+            <span class="dtag h">WithOpenApi() — Swagger integration</span>
+            <span class="dtag warn">Minimal API vs Controller — qachon nima?</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 48</div></div>
+        <div class="day-body">
+          <div class="day-topic">Swagger/OpenAPI — Swashbuckle, Scalar, versioning</div>
+          <div class="day-tags">
+            <span class="dtag h">Swashbuckle.AspNetCore</span>
+            <span class="dtag h">XML comments — documentation</span>
+            <span class="dtag h">SwaggerUI — interactive docs</span>
+            <span class="dtag h">Scalar — modern Swagger UI</span>
+            <span class="dtag h">IOperationFilter — custom schema</span>
+            <span class="dtag">Bearer auth in Swagger</span>
+            <span class="dtag">Multiple API groups</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 49</div></div>
+        <div class="day-body">
+          <div class="day-topic">API Versioning — URL, header, query string</div>
+          <div class="day-tags">
+            <span class="dtag h">Asp.Versioning.Mvc</span>
+            <span class="dtag h">URL versioning — /api/v1/products</span>
+            <span class="dtag h">Header versioning — api-version: 2.0</span>
+            <span class="dtag h">QueryString — ?api-version=1.0</span>
+            <span class="dtag h">[ApiVersion("2.0")]</span>
+            <span class="dtag">[MapToApiVersion("2.0")]</span>
+            <span class="dtag">Deprecated versions</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 50</div></div>
+        <div class="day-body">
+          <div class="day-topic">HttpClient — typed client, Polly resilience, Refit</div>
+          <div class="day-tags">
+            <span class="dtag h">IHttpClientFactory — named, typed</span>
+            <span class="dtag h">Typed HttpClient — DI</span>
+            <span class="dtag h">Polly — Retry, Circuit Breaker, Timeout</span>
+            <span class="dtag h">Microsoft.Extensions.Http.Resilience</span>
+            <span class="dtag h">Refit — interface-based REST client</span>
+            <span class="dtag">DelegatingHandler — pipeline</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Hybrid app — MVC frontend + REST API backend, Swagger, versioning, Refit client</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W11 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 11</span>
+      <div class="week-info">
+        <div class="week-title">Security — CSRF, XSS, CORS, Rate Limiting, HTTPS, OWASP</div>
+        <div class="week-sub">OWASP Top 10, Data Protection, Security headers, CSP</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 51</div></div>
+        <div class="day-body">
+          <div class="day-topic">CSRF/XSRF — AntiForgeryToken, ValidateAntiForgeryToken</div>
+          <div class="day-tags">
+            <span class="dtag h">CSRF attack nima</span>
+            <span class="dtag h">AntiforgeryToken — hidden field</span>
+            <span class="dtag h">[ValidateAntiForgeryToken]</span>
+            <span class="dtag h">[AutoValidateAntiforgeryToken] — global</span>
+            <span class="dtag h">IAntiforgery — API'da manual</span>
+            <span class="dtag">SameSite cookie — CSRF kamaytirish</span>
+            <span class="dtag warn">SPA + MVC — CSRF qanday ishlaydi</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 52</div></div>
+        <div class="day-body">
+          <div class="day-topic">XSS prevention, Content Security Policy, Data Protection</div>
+          <div class="day-tags">
+            <span class="dtag h">Razor HTML encoding — default xavfsiz</span>
+            <span class="dtag h">@Html.Raw() — xavfli, qachon kerak</span>
+            <span class="dtag h">Content Security Policy (CSP) header</span>
+            <span class="dtag h">IDataProtector — sensitive data encrypt</span>
+            <span class="dtag">Data Protection key management</span>
+            <span class="dtag h">AddHsts() — HSTS header</span>
+            <span class="dtag">Security headers — X-Frame-Options, X-Content-Type</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 53</div></div>
+        <div class="day-body">
+          <div class="day-topic">CORS — policy, named, endpoint-specific</div>
+          <div class="day-tags">
+            <span class="dtag h">AddCors() — policy yaratish</span>
+            <span class="dtag h">WithOrigins(), AllowAnyMethod(), AllowAnyHeader()</span>
+            <span class="dtag h">AllowCredentials() — cookie bilan</span>
+            <span class="dtag h">UseCors() — global</span>
+            <span class="dtag h">[EnableCors("PolicyName")] — endpoint</span>
+            <span class="dtag warn">AllowAnyOrigin + AllowCredentials — XASAN</span>
+            <span class="dtag">Preflight request — OPTIONS</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 54</div></div>
+        <div class="day-body">
+          <div class="day-topic">Rate Limiting — fixed window, sliding window, token bucket</div>
+          <div class="day-tags">
+            <span class="dtag h">AddRateLimiter() — .NET 7+</span>
+            <span class="dtag h">FixedWindowLimiter</span>
+            <span class="dtag h">SlidingWindowLimiter</span>
+            <span class="dtag h">TokenBucketLimiter</span>
+            <span class="dtag h">ConcurrencyLimiter</span>
+            <span class="dtag">[EnableRateLimiting("policy")]</span>
+            <span class="dtag h">429 Too Many Requests</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 55</div></div>
+        <div class="day-body">
+          <div class="day-topic">OWASP Top 10 — SQL injection, IDOR, Broken Auth va boshqalar</div>
+          <div class="day-tags">
+            <span class="dtag h">A01 Broken Access Control — IDOR</span>
+            <span class="dtag h">A02 Cryptographic Failures</span>
+            <span class="dtag h">A03 Injection — SQL, Command</span>
+            <span class="dtag h">A07 Identification Failures</span>
+            <span class="dtag">dotnet security scanner</span>
+            <span class="dtag h">OWASP ZAP — scan</span>
+            <span class="dtag">Dependency audit — dotnet list package --vulnerable</span>
+          </div>
+          <div class="day-note project">🔨 Hafta loyiha: Security audit — CSRF, XSS, CORS, Rate limiting, OWASP scan, fix vulnerabilities</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- W12 -->
+  <div class="week-block">
+    <div class="week-header" onclick="toggle(this)">
+      <span class="week-num">HAFTA 12</span>
+      <div class="week-info">
+        <div class="week-title">🏆 YAKUNIY HAFTA — Performance, Deploy, CI/CD, Graduation</div>
+        <div class="week-sub">Bundling, Health checks, Docker, Nginx, GitHub Actions, yakuniy loyiha</div>
+      </div>
+      <span class="week-hours">10 soat</span>
+      <span class="week-arrow">▼</span>
+    </div>
+    <div class="week-days">
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">DU</div><div class="day-num">Kun 56</div></div>
+        <div class="day-body">
+          <div class="day-topic">Performance — Response compression, Bundling, Minification</div>
+          <div class="day-tags">
+            <span class="dtag h">AddResponseCompression() — Gzip, Brotli</span>
+            <span class="dtag h">UseResponseCompression()</span>
+            <span class="dtag h">LibSass / WebOptimizer — bundle + minify</span>
+            <span class="dtag h">asp-append-version — cache busting</span>
+            <span class="dtag">CDN — static assets</span>
+            <span class="dtag h">HTTP/2 — multiplexing</span>
+            <span class="dtag">Kestrel tuning — thread pool</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">SE</div><div class="day-num">Kun 57</div></div>
+        <div class="day-body">
+          <div class="day-topic">Health Checks — custom checks, UI dashboard</div>
+          <div class="day-tags">
+            <span class="dtag h">AddHealthChecks()</span>
+            <span class="dtag h">MapHealthChecks("/health")</span>
+            <span class="dtag h">Custom IHealthCheck</span>
+            <span class="dtag h">Database health check</span>
+            <span class="dtag h">Redis, external API checks</span>
+            <span class="dtag">AspNetCore.Diagnostics.HealthChecks — UI</span>
+            <span class="dtag h">Liveness vs Readiness — Kubernetes</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">CH</div><div class="day-num">Kun 58</div></div>
+        <div class="day-body">
+          <div class="day-topic">Docker + Nginx — containerize va deploy</div>
+          <div class="day-tags">
+            <span class="dtag h">Dockerfile — multi-stage build</span>
+            <span class="dtag h">docker-compose — app + db + redis</span>
+            <span class="dtag h">Nginx — reverse proxy</span>
+            <span class="dtag h">SSL — Let's Encrypt + Certbot</span>
+            <span class="dtag">Environment-specific config</span>
+            <span class="dtag h">ASPNETCORE_ENVIRONMENT=Production</span>
+            <span class="dtag">Secrets — user secrets, env vars</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">PA</div><div class="day-num">Kun 59</div></div>
+        <div class="day-body">
+          <div class="day-topic">GitHub Actions CI/CD — build, test, deploy pipeline</div>
+          <div class="day-tags">
+            <span class="dtag h">Build → Test → Docker build → Push</span>
+            <span class="dtag h">xUnit tests in CI</span>
+            <span class="dtag h">Docker Hub / GHCR push</span>
+            <span class="dtag h">SSH deploy — server'ga pull + restart</span>
+            <span class="dtag">Azure Web App deploy</span>
+            <span class="dtag h">Secrets — GitHub Secrets</span>
+            <span class="dtag">Environment protection rules</span>
+          </div>
+        </div>
+      </div>
+      <div class="day-row">
+        <div class="day-side"><div class="day-name">JU</div><div class="day-num">Kun 60</div></div>
+        <div class="day-body">
+          <div class="day-topic">🎓 YAKUNIY TAQDIMOT — Sertifikat marosimi</div>
+          <div class="day-tags"><span class="dtag h">LOYIHA TAQDIMOTI</span></div>
+          <div class="day-note project">🏆 TABRIKLAYMIZ! 60 kun · 120 soat · MVC PRO! Yakuniy loyiha: E-Learning platformasi — Areas (Admin, Instructor, Student), Identity + 2FA + Google, Filters, Redis cache, Output cache, SignalR live chat, API + MVC hybrid, Rate limiting, Docker + Nginx + SSL, GitHub Actions CI/CD. Siz endi ASP.NET Core MVC Senior Developer siz!</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</div>
+<script src="mvc.js"></script>
+</body>
+</html>
